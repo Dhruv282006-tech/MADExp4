@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/bg"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Event Handling Demo"
+        android:textSize="22sp"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:layout_gravity="center"/>
+
+    <!-- Click Button -->
+    <Button
+        android:id="@+id/btnClick"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Click Button"
+        android:backgroundTint="@color/purple"
+        android:textColor="@color/white"
+        android:layout_marginTop="20dp"/>
+
+    <!-- Long Press Button -->
+    <Button
+        android:id="@+id/btnLong"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Long Press Button"
+        android:backgroundTint="@color/purple"
+        android:textColor="@color/white"
+        android:layout_marginTop="10dp"/>
+
+    <!-- Multi Button -->
+    <Button
+        android:id="@+id/btnMulti"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Multiple Action Button"
+        android:backgroundTint="@color/purple"
+        android:textColor="@color/white"
+        android:layout_marginTop="10dp"/>
+
+    <!-- Gesture Area -->
+    <TextView
+        android:id="@+id/tvGesture"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:text="Touch Here for Gestures"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:background="@color/grey"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>
